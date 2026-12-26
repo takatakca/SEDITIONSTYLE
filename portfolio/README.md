@@ -50,6 +50,9 @@ Préparé le 12 décembre 2026. Seul site partout : **SEDITIONSTYLE.CA**.
 
 ## Images de ce pack
 
+> **Les fichiers listés ci-dessous ne sont pas encore dans ce dépôt** (vérifié le 26 décembre 2026).
+> Les liens et les chiffres du registre ne sont pas touchés par cette note.
+
 - `registre-publication-chiffres.png` (1920×1080) — les chiffres du registre.
 - `banniere-youtube-sedition-style-2560x1440.png` — bannière YouTube v2.
 - `filigrane-sedition-style-fond-sombre.png` — filigrane transparent sur fond sombre.
